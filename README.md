@@ -18,4 +18,4 @@
 <a href="https://github.com/Downspice"><img src="assets/stage/contact-3.svg" height="46" alt="GitHub" /></a>
 </p>
 
-<p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="9 followers, Accra, Ghana. TypeScript, Expo, Next.js, NestJS, Python." /></p>
+<p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="Software engineer in Accra, Ghana. TypeScript, Expo, Next.js, NestJS, Python." /></p>
