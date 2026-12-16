@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="Software engineer. 9 followers. Accra, Ghana. TypeScript, Expo, Next.js, NestJS, Python."><title>Software engineer. 9 followers. Accra, Ghana. TypeScript, Expo, Next.js, NestJS, Python.</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="Software engineer in Accra, Ghana. TypeScript, Expo, Next.js, NestJS, Python."><title>Software engineer in Accra, Ghana. TypeScript, Expo, Next.js, NestJS, Python.</title><style>
 .slamL{animation:slamL .45s cubic-bezier(.2,1.4,.4,1)}
 .slamR{animation:slamR .45s cubic-bezier(.2,1.4,.4,1)}
 @keyframes slamL{from{transform:translateX(-1040px)}to{transform:none}}
@@ -22,9 +22,9 @@
 </g>
 <clipPath id="tick"><rect x="20" y="8" width="860" height="24"/></clipPath>
 <g clip-path="url(#tick)">
-  <g class="marquee" style="--d:-1327.2px;animation-duration:28s" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#fff">
-    <text x="20" y="25" textLength="1327.2" lengthAdjust="spacing">SOFTWARE ENGINEER    ★    9 FOLLOWERS    ★    ACCRA, GHANA    ★    TYPESCRIPT · EXPO · NEXT.JS · NESTJS · PYTHON    ★    CODE WITH CULTURE. SHIP WITH CONFIDENCE.    ★    </text>
-    <text x="1347.2" y="25" textLength="1327.2" lengthAdjust="spacing">SOFTWARE ENGINEER    ★    9 FOLLOWERS    ★    ACCRA, GHANA    ★    TYPESCRIPT · EXPO · NEXT.JS · NESTJS · PYTHON    ★    CODE WITH CULTURE. SHIP WITH CONFIDENCE.    ★    </text>
+  <g class="marquee" style="--d:-1171.1px;animation-duration:25s" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#fff">
+    <text x="20" y="25" textLength="1171.1" lengthAdjust="spacing">SOFTWARE ENGINEER    ★    ACCRA, GHANA    ★    TYPESCRIPT · EXPO · NEXT.JS · NESTJS · PYTHON    ★    CODE WITH CULTURE. SHIP WITH CONFIDENCE.    ★    </text>
+    <text x="1191.1" y="25" textLength="1171.1" lengthAdjust="spacing">SOFTWARE ENGINEER    ★    ACCRA, GHANA    ★    TYPESCRIPT · EXPO · NEXT.JS · NESTJS · PYTHON    ★    CODE WITH CULTURE. SHIP WITH CONFIDENCE.    ★    </text>
   </g>
 </g>
 </svg>

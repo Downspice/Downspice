@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="Joseph Awer (@Downspice), software engineer. 9 followers, on GitHub since 2020." /></p>
+<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="Joseph Awer (@Downspice), software engineer. On GitHub since 2020." /></p>
 
 <p align="center"><img src="assets/stage/about.svg" width="100%" alt="Software engineer in Accra. Mobile with Expo and React Native, full-stack web with Next.js, NestJS, and Python. I ship typed systems for logistics, health portals, and local-first tools. Code with culture. Ship with confidence." /></p>
 
@@ -18,4 +18,4 @@
 <a href="https://github.com/Downspice"><img src="assets/stage/contact-3.svg" height="46" alt="GitHub" /></a>
 </p>
 
-<p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="Software engineer in Accra, Ghana. TypeScript, Expo, Next.js, NestJS, Python." /></p>
+<p align="center"><img src="assets/stage/ticker.svg" width="100%" alt="Software engineer in Accra, Ghana. TypeScript, Expo, Next.js, NestJS, Python. Code with culture." /></p>
